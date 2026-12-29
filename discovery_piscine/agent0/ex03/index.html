@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="article-card">
+
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date"></span>
+            </div>
+
+            <div class="article-body">
+                        <p><h2>Serious Article</h2></p>
+        <p>**AI Tutor Launch Promises Personalized Study Support, Sparks Debate Over Classroom Dependence**</p>
+        <br>
+        <p>A leading technology firm unveiled an artificial‑intelligence‑powered assistant aimed at helping students grasp challenging concepts, condense lesson material, and keep track of assignments. The company frames the tool as a step toward more inclusive education, leveraging AI to level the playing field for learners of all backgrounds. At the same time, educators are voicing concerns that reliance on such technology could undermine independent study habits.</p>
+        <br>
+        <p>The assistant, accessible via desktop and mobile platforms, employs natural‑language processing to break down complex subjects into digestible explanations. Users can paste lecture notes or textbook excerpts and receive concise summaries, as well as generate customized study schedules that sync with existing calendars. The firm emphasizes that the service is designed to complement, not replace, traditional teaching methods.</p>
+        <br>
+        <p>Supporters argue that the technology could close gaps for students who lack tutoring resources or who struggle with language barriers. By providing instant clarification and organizational tools, the AI could free up classroom time for deeper discussion and critical thinking. Proponents also note the potential for the platform to adapt to individual learning styles, offering a degree of personalization that many schools cannot afford.</p>
+        <br>
+        <p>Conversely, a growing chorus of teachers worries that easy access to AI‑generated answers may erode students’ problem‑solving skills and diminish the value of effortful learning. Some educators fear that the tool could become a shortcut, encouraging superficial engagement with material rather than fostering long‑term comprehension. The debate highlights a broader tension between technological innovation and pedagogical integrity.</p>
+        <br>
+        <p>“Technology should empower students, not replace the intellectual rigor that comes from grappling with difficult concepts,” said a senior educator who preferred not to be named. “We welcome tools that support learning, but we must ensure they are used responsibly and in harmony with sound teaching practices.”</p>
+        <p><h2>Satirical Article</h2></p>
+        <p>**AI Study Buddy Rolls Out, Teachers Fear It Will Roll Over Critical Thinking**</p>
+        <br>
+        <p>A technology company has unveiled an artificial‑intelligence assistant built expressly for students. The tool promises to explain difficult subjects, summarize lessons and keep assignments neatly filed away. While the company touts a new era of accessible education, a handful of teachers are already drafting cautionary memos about over‑reliance on a digital tutor.</p>
+        <br>
+        <p>The AI assistant’s résumé reads like a cheat‑sheet for any over‑burdened pupil: it can break down complex concepts into bite‑size explanations, turn hours of lecture notes into one‑page digests, and nudge students to submit their homework before the deadline. All of this, the company says, is “making education more accessible through technology.”</p>
+        <br>
+        <p>In the faculty lounge, the reaction is less enthusiastic. Some educators worry that students will outsource not just the grunt work of note‑taking but the very act of thinking itself. “If a bot can do the heavy lifting, why bother lifting at all?” one teacher muttered, half‑joking, half‑serious.</p>
+        <br>
+        <p>Critics also point out a potential irony: an assistant that helps organize assignments might inadvertently teach students the art of procrastination on a grander scale. After all, if the AI can remind you to start that essay, perhaps the real lesson is learning to trust a machine to manage your deadlines.</p>
+        <br>
+        <p>“Our goal is to level the playing field, not to replace the classroom,” a company spokesperson said, acknowledging the concerns while promising that the assistant will “complement, not dominate, the learning experience.”</p>
+            </div>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const dateEl = document.getElementById("article-date");
+        if (dateEl) {
+            const now = new Date();
+            dateEl.textContent = now.toLocaleDateString("en-GB", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+        }
+    </script>
+
+</body>
+</html>
